@@ -1,0 +1,20 @@
+{
+  "name": "appium-codeceptjs",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "codeceptjs run --steps",
+    "ios": "codeceptjs run --config ./codecept.ios.conf.js --steps",
+    "android": "codeceptjs run --config ./codecept.android.conf.js --steps"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@testomatio/reporter": "^2.10.1",
+    "codeceptjs": "^4.0.9",
+    "playwright": "^1.61.1",
+    "webdriverio": "^8.6.3"
+  }
+}
